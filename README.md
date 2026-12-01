@@ -219,3 +219,18 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - **#13 demorose.me** (`blog.demorose.me`, `DOFOLLOW`, `3` links, `3336` chars): [Production AI Agent Orchestration vs. No-Code Automation (2026): Framework Lock-In and Task-Volume Cost Curves](https://blog.demorose.me/d/53v4dwqz18)
 - **#14 foxylo.xyz** (`blog.foxylo.xyz`, `DOFOLLOW`, `2` links, `3325` chars): [Commercial Fleet Telematics & Heavy-Duty Maintenance ERP (2026): AI Dash Cam Subscriptions vs. VMRS Shop Cost Control](https://blog.foxylo.xyz/d/tf17sxs1wx)
 - **#15 lokipropagand.art** (`historiette.lokipropagand.art`, `DOFOLLOW`, `2` links, `3512` chars): [Modern B2B Outbound Unit Economics (2026): Data Enrichment Credit Burn vs. Multi-Inbox Deliverability Infrastructure](https://historiette.lokipropagand.art/d/nc32mjakzc)
+
+### December 1, 2026 (`v2026.12.01`) — 4 Search-Intent Calculator Upgrades & 5 Iron-Gate Verified Live `DOFOLLOW` Citations (`20 / 50`)
+
+**Upgraded Interactive Calculators (GSC High-Impression Intent Upgrades):**
+- [Apollo vs ZoomInfo vs Clay — Cost per 1,000 Verified B2B Leads & $15K Break-Even](https://aisaascompass.com/articles/apollo-vs-zoominfo-vs-clay/)
+- [Instantly vs Smartlead vs Lemlist — Best Smartlead Alternatives & Unlimited Inbox TCO](https://aisaascompass.com/articles/instantly-vs-smartlead-vs-lemlist/)
+- [Glofox Pricing vs Mindbody vs PushPress — Boutique Gym SaaS & Merchant Fee Calculator](https://aisaascompass.com/articles/mindbody-vs-pushpress-vs-glofox-gym-calculator/)
+- [Best Executive AI Meeting Notetakers for HubSpot & Salesforce CRM Sync](https://aisaascompass.com/articles/top-ai-meeting-assistants-note-takers/)
+
+**Verified Live `DOFOLLOW` External Publications (Tier-2 Crawl Bridge):**
+- **#16 undeadnetwork.de** (`word.undeadnetwork.de`, `DOFOLLOW`, `2` links, `3244` chars): [B2B Revenue Stack Economics (2026): Waterfall Data Enrichment vs. Unlimited-Inbox Cold Email Infrastructure](https://word.undeadnetwork.de/d/8q7uw6p0wa)
+- **#17 niklas-meinzer.de** (`blog.niklas-meinzer.de`, `DOFOLLOW`, `3` links, `3245` chars): [High-Retention SaaS Operations (2026): Executive AI Meeting CRM Sync and Boutique Fitness Studio Payment Economics](https://blog.niklas-meinzer.de/d/51vg0xwhkx)
+- **#18 szkod.ovh** (`write.szkod.ovh`, `DOFOLLOW`, `3` links, `2852` chars): [Technical Infrastructure TCO Benchmarks (2026): Production Vector Database Memory Curves & MSP RMM Endpoint Scaling](https://write.szkod.ovh/d/y961jq6d4u)
+- **#19 entropie.is** (`blog.entropie.is`, `DOFOLLOW`, `2` links, `3211` chars): [High-Ticket Asset Vertical SaaS (2026): Marina Slip & Boatyard ERP vs. Automotive Dealer VIN Appraisal Economics](https://blog.entropie.is/d/pruclvwzfa)
+- **#20 theadamcooper.com** (`blog.theadamcooper.com`, `DOFOLLOW`, `2` links, `3322` chars): [Specialty Healthcare Practice Management in 2026: Cloud Orthodontic Imaging PMS vs. Multi-Practitioner Allied Health EMR TCO](https://blog.theadamcooper.com/d/r5fu3bgbs4)
