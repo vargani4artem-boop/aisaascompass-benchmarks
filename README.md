@@ -234,3 +234,18 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - **#18 szkod.ovh** (`write.szkod.ovh`, `DOFOLLOW`, `3` links, `2852` chars): [Technical Infrastructure TCO Benchmarks (2026): Production Vector Database Memory Curves & MSP RMM Endpoint Scaling](https://write.szkod.ovh/d/y961jq6d4u)
 - **#19 entropie.is** (`blog.entropie.is`, `DOFOLLOW`, `2` links, `3211` chars): [High-Ticket Asset Vertical SaaS (2026): Marina Slip & Boatyard ERP vs. Automotive Dealer VIN Appraisal Economics](https://blog.entropie.is/d/pruclvwzfa)
 - **#20 theadamcooper.com** (`blog.theadamcooper.com`, `DOFOLLOW`, `2` links, `3322` chars): [Specialty Healthcare Practice Management in 2026: Cloud Orthodontic Imaging PMS vs. Multi-Practitioner Allied Health EMR TCO](https://blog.theadamcooper.com/d/r5fu3bgbs4)
+
+### December 2, 2026 (`v2026.12.02`) — GSC 404/403 Cleanup + 4 Search-Intent Calculator Upgrades & 5 Iron-Gate Verified Live `DOFOLLOW` Citations (`25 / 50` Milestone!)
+
+**Upgraded Interactive Calculators (GSC High-Impression Intent Upgrades):**
+- [Best Vector Databases for RAG — Pinecone vs Qdrant vs Weaviate RAM & Latency Calculator](https://aisaascompass.com/articles/best-vector-databases-rag-benchmarks/)
+- [Clay vs Lemlist vs Warmy — Outbound Waterfall Enrichment & Warmup Stack Calculator](https://aisaascompass.com/articles/clay-vs-lemlist-vs-warmy/)
+- [NinjaOne vs Atera vs Syncro — MSP RMM Per-Endpoint vs Per-Tech Break-Even Calculator](https://aisaascompass.com/articles/ninjaone-vs-atera-vs-syncro-rmm-calculator/)
+- [Otter.ai vs tl;dv vs Fireflies.ai — AI Meeting Transcription Limits & Team Cost Calculator](https://aisaascompass.com/articles/otter-ai-vs-tldv-vs-fireflies/)
+
+**Verified Live `DOFOLLOW` External Publications (Tier-2 Crawl Bridge):**
+- **#21 dranik.party** (`wf.dranik.party`, `DOFOLLOW`, `2` links, `2810` chars): [Cloud Scaling Inflection Points (2026): Quantized Vector Search Clusters vs. Per-Endpoint MSP RMM Economics](https://wf.dranik.party/d/b7f4jddtlr)
+- **#22 interordi.com** (`blog.interordi.com`, `DOFOLLOW`, `3` links, `2829` chars): [Modern GTM Productivity Economics (2026): Outbound Enrichment & Warmup Stacks vs. Unlimited AI Meeting Transcription](https://blog.interordi.com/d/uruuwrzrti)
+- **#23 maxvolu.me** (`maxvolu.me`, `DOFOLLOW`, `3` links, `2444` chars): [Organic B2B SaaS Acquisition Architecture (2026): Programmatic SEO Guardrails and Autonomous AI Content Pipelines](https://maxvolu.me/d/2w7ppelrez)
+- **#24 adieuinternet.com** (`blog.adieuinternet.com`, `DOFOLLOW`, `2` links, `2349` chars): [Enterprise Autonomous Support & Workflow Agents (2026): Resolution-Based Pricing vs. Multi-Agent Orchestration ROI](https://blog.adieuinternet.com/d/vdwtwobdh0)
+- **#25 djiko.net** (`blog.djiko.net`, `DOFOLLOW`, `2` links, `2407` chars): [Enterprise AI Governance & Revenue Platforms (2026): CRM Agent Ecosystems vs. Automated AI Code Security Reviews](https://blog.djiko.net/d/ldxd3flyo6)
