@@ -249,3 +249,14 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - **#23 maxvolu.me** (`maxvolu.me`, `DOFOLLOW`, `3` links, `2444` chars): [Organic B2B SaaS Acquisition Architecture (2026): Programmatic SEO Guardrails and Autonomous AI Content Pipelines](https://maxvolu.me/d/2w7ppelrez)
 - **#24 adieuinternet.com** (`blog.adieuinternet.com`, `DOFOLLOW`, `2` links, `2349` chars): [Enterprise Autonomous Support & Workflow Agents (2026): Resolution-Based Pricing vs. Multi-Agent Orchestration ROI](https://blog.adieuinternet.com/d/vdwtwobdh0)
 - **#25 djiko.net** (`blog.djiko.net`, `DOFOLLOW`, `2` links, `2407` chars): [Enterprise AI Governance & Revenue Platforms (2026): CRM Agent Ecosystems vs. Automated AI Code Security Reviews](https://blog.djiko.net/d/ldxd3flyo6)
+
+### December 3, 2026 (`v2026.12.03`) — Red-Team 50-Platform Goldlist Overhaul + 4 Vertical B2B TCO Calculator Upgrades & Live Verified `DOFOLLOW` Listing
+
+**Upgraded Interactive Calculators (GSC High-Impression Intent Upgrades):**
+- [FlexiBake vs Cybake vs Wherefour — Commercial Bakery ERP, DSD Routes & FSMA 204 TCO Calculator](https://aisaascompass.com/articles/flexibake-vs-cybake-vs-wherefour-bakery-erp-calculator/)
+- [PioneerRx vs Liberty Software vs PrimeRx — Independent Pharmacy PMS & PBM Switch Fee Calculator](https://aisaascompass.com/articles/pioneer-rx-vs-liberty-software-vs-primerx-pharmacy-pms-calculator/)
+- [Sol-Ark 15K vs EG4 18kPV vs Victron Quattro — Hybrid Solar Inverter & Battery TCO Calculator](https://aisaascompass.com/articles/sol-ark-15k-vs-eg4-18kpv-vs-victron-battery-calculator/)
+- [Tebra vs DrChrono vs athenahealth — Independent Medical EHR & % of Collections RCM Calculator](https://aisaascompass.com/articles/athenahealth-vs-tebra-vs-drchrono-ehr-calculator/)
+
+**Newly Verified Live `DOFOLLOW` External Directory Node (Tier-2 Crawl Bridge):**
+- **DevElif Directory (`develif.com`, `DOFOLLOW`, `Indexable=True`, `Sitemap Included`):** [AI SaaS Compass on DevElif](https://develif.com/s/ai-saas-compass)
