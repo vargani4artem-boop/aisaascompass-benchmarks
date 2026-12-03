@@ -258,5 +258,7 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - [Sol-Ark 15K vs EG4 18kPV vs Victron Quattro — Hybrid Solar Inverter & Battery TCO Calculator](https://aisaascompass.com/articles/sol-ark-15k-vs-eg4-18kpv-vs-victron-battery-calculator/)
 - [Tebra vs DrChrono vs athenahealth — Independent Medical EHR & % of Collections RCM Calculator](https://aisaascompass.com/articles/athenahealth-vs-tebra-vs-drchrono-ehr-calculator/)
 
-**Newly Verified Live `DOFOLLOW` External Directory Node (Tier-2 Crawl Bridge):**
-- **DevElif Directory (`develif.com`, `DOFOLLOW`, `Indexable=True`, `Sitemap Included`):** [AI SaaS Compass on DevElif](https://develif.com/s/ai-saas-compass)
+**Newly Verified Live `DOFOLLOW` External Directory Nodes (Tier-2 Crawl Bridge):**
+- **StartupBuffer (`startupbuffer.com`, `DR 45`, `SSR DOFOLLOW`, `Indexable=True`):** [AI SaaS Compass on StartupBuffer](https://startupbuffer.com/startup/ai-saas-compass)
+- **DevElif Directory (`develif.com`, `DR 23`, `SSR DOFOLLOW`, `Indexable=True`, `Sitemap Included`):** [AI SaaS Compass on DevElif](https://develif.com/s/ai-saas-compass)
+- **NotHumanSearch (`nothumansearch.ai`, `SSR DOFOLLOW`, `Indexable=True`):** [AI SaaS Compass on NotHumanSearch](https://nothumansearch.ai/site/aisaascompass.com)
