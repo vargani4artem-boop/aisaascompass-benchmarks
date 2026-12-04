@@ -261,4 +261,16 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 **Newly Verified Live `DOFOLLOW` External Directory Nodes (Tier-2 Crawl Bridge):**
 - **StartupBuffer (`startupbuffer.com`, `DR 45`, `SSR DOFOLLOW`, `Indexable=True`):** [AI SaaS Compass on StartupBuffer](https://startupbuffer.com/startup/ai-saas-compass)
 - **DevElif Directory (`develif.com`, `DR 23`, `SSR DOFOLLOW`, `Indexable=True`, `Sitemap Included`):** [AI SaaS Compass on DevElif](https://develif.com/s/ai-saas-compass)
-- **NotHumanSearch (`nothumansearch.ai`, `SSR DOFOLLOW`, `Indexable=True`):** [AI SaaS Compass on NotHumanSearch](https://nothumansearch.ai/site/aisaascompass.com)
+- **NotHumanSearch (`nothumansearch.ai`, `SSR DOFOLLOW`, `Indexable=True`, Score `35/100` with `/llms.txt`):** [AI SaaS Compass on NotHumanSearch](https://nothumansearch.ai/site/aisaascompass.com)
+
+### December 4, 2026 (`v2026.12.04`) — `/llms.txt` Agentic Discovery Manifest + 4 Zero-Click GSC Calculator Upgrades & Goldlist v3.2 (50/50)
+
+**AI / Agentic Discovery Upgrade:**
+- Deployed **[`llms.txt`](https://aisaascompass.com/llms.txt)** (`llmstxt.org` spec, `54.5 KB`, `182` lines indexing all core hubs, 5 categories, 150 CSV datasets, and all 102+ calculators) — boosting independent agentic readiness verification on [NotHumanSearch](https://nothumansearch.ai/site/aisaascompass.com) from `10/100` to **`35/100`**.
+
+**Upgraded Interactive Calculators (GSC High-Impression Zero-Click Intent Upgrades):**
+- [LinenMaster vs Spindle vs Bundle (2026) — Commercial Laundry Modules, UHF RFID Loss & PPOH Labor Calculator](https://aisaascompass.com/articles/linenmaster-vs-spindle-vs-bundle-commercial-laundry-calculator/)
+- [Dockwa vs PierVantage vs Molo (2026) — Marina Websites, Boat Rental, Fuel Dock POS & Slip Billing Calculator](https://aisaascompass.com/articles/molo-vs-dockwa-vs-piervantage-marina-calculator/)
+- [Enterprise AI Coding Assistants (2026) — Cursor vs GitHub Copilot vs Windsurf vs Claude Code SOC 2, SSO & Monorepo Matrix](https://aisaascompass.com/articles/top-ai-coding-assistants-enterprise/)
+- [Lovable vs v0 by Vercel vs Bolt.new (2026) — Real Pricing, Prompt Burn & PCI-DSS / SOC 2 Compliance Calculator](https://aisaascompass.com/articles/v0-by-vercel-vs-bolt-new-vs-lovable/)
+- [Tavus vs HeyGen vs Synthesia (2026) — Conversational AI Video Pricing & TCO CTR Refresh](https://aisaascompass.com/articles/synthesia-vs-heygen-vs-tavus/)
