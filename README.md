@@ -274,3 +274,16 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - [Enterprise AI Coding Assistants (2026) — Cursor vs GitHub Copilot vs Windsurf vs Claude Code SOC 2, SSO & Monorepo Matrix](https://aisaascompass.com/articles/top-ai-coding-assistants-enterprise/)
 - [Lovable vs v0 by Vercel vs Bolt.new (2026) — Real Pricing, Prompt Burn & PCI-DSS / SOC 2 Compliance Calculator](https://aisaascompass.com/articles/v0-by-vercel-vs-bolt-new-vs-lovable/)
 - [Tavus vs HeyGen vs Synthesia (2026) — Conversational AI Video Pricing & TCO CTR Refresh](https://aisaascompass.com/articles/synthesia-vs-heygen-vs-tavus/)
+
+### December 6–7, 2026 (`v2026.12.06`) — 3 Newly Verified High-DR Live `DOFOLLOW` Listings (`DR 72–75`, `11 / 50` Live!) + 4 Search-Intent Calculator Upgrades
+
+**Upgraded Interactive Benchmarks & TCO Calculators (GSC High-Impression 0-Click Upgrades):**
+- [Mews vs Cloudbeds vs Little Hotelier (2026) — Independent & Small Hotel PMS TCO Calculator](https://aisaascompass.com/articles/cloudbeds-vs-mews-vs-little-hotelier-pms-calculator/)
+- [Best AI Sales Dialers & Live Call Coaching (2026) — Orum vs Nooks vs Balto vs Kixie ROI Calculator](https://aisaascompass.com/articles/best-ai-sales-dialers-automation/)
+- [Best MaidCentral Alternatives (2026) — MaidCentral vs BookingKoala vs Launch27 Cleaning ERP Calculator](https://aisaascompass.com/articles/maidcentral-vs-bookingkoala-vs-launch27-cleaning-calculator/)
+- [Kling 1.5 vs Runway Gen-3 vs Luma Dream Machine vs Sora (2026) — AI Video Physics & Cost Calculator](https://aisaascompass.com/articles/kling-15-vs-runway-gen3-vs-luma-dream-machine/)
+
+**Newly Approved / Verified Live `DOFOLLOW` Root-Domain Citations (Tier-2 Crawl Bridge — Iron Gate 5/5 Passed):**
+- **[Viesearch Human-Edited Web Directory — `viesearch.com` (`DR 75`, 3 pure SSR `DOFOLLOW` links → `/tools`, `index, follow`)](https://viesearch.com/2bllw/ai-saas-compass-b2b-software-ai-tco-benchmark-directory)**
+- **[LibHunt Open-Source & SaaS Alternatives — `libhunt.com` (`DR 73`, 2 pure SSR `DOFOLLOW` links → `/datasets/`, Activity `7.7`)](https://www.libhunt.com/r/aisaascompass-benchmarks)**
+- **[LinkCentre Global Directory (since 1996) — `linkcentre.com` (`DR 72`, Page 1 `Strategy Tools`, 2 pure SSR `DOFOLLOW` links `rel=""` → `/`, `index, follow`)](https://www.linkcentre.com/computers-internet/software/business-solutions/strategy-tools/)** ([Public Review Page](https://www.linkcentre.com/review/1756709/aisaascompass-com))
