@@ -287,3 +287,16 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - **[Viesearch Human-Edited Web Directory — `viesearch.com` (`DR 75`, 3 pure SSR `DOFOLLOW` links → `/tools`, `index, follow`)](https://viesearch.com/2bllw/ai-saas-compass-b2b-software-ai-tco-benchmark-directory)**
 - **[LibHunt Open-Source & SaaS Alternatives — `libhunt.com` (`DR 73`, 2 pure SSR `DOFOLLOW` links → `/datasets/`, Activity `7.7`)](https://www.libhunt.com/r/aisaascompass-benchmarks)**
 - **[LinkCentre Global Directory (since 1996) — `linkcentre.com` (`DR 72`, Page 1 `Strategy Tools`, 2 pure SSR `DOFOLLOW` links `rel=""` → `/`, `index, follow`)](https://www.linkcentre.com/computers-internet/software/business-solutions/strategy-tools/)** ([Public Review Page](https://www.linkcentre.com/review/1756709/aisaascompass-com))
+### December 7–8, 2026 (v2026.12.07) — Search-Intent TCO Upgrades & Verified Directory Index
+
+**Deeply Upgraded Vertical SaaS TCO Calculators (December 2026 Pricing & Query Audits):**
+- **Self-Storage FMS (SiteLink vs storEDGE vs Easy Storage Solutions):** [Self-Storage FMS Pricing & Website Cost Calculator](https://aisaascompass.com/articles/sitelink-vs-storedge-vs-easystorage-self-storage-calculator/) — interactive storEDGE FMS website fee, tenant protection revenue share, and multi-facility TCO model.
+- **Mobile Home Park & Residential PM (DoorLoop vs Buildium vs AppFolio):** [DoorLoop vs Buildium vs AppFolio TCO Calculator](https://aisaascompass.com/articles/doorloop-vs-buildium-vs-appfolio/) — dedicated small mobile home park lot-rent and utility RUBS billing module.
+- **Residential Construction ERP (Projul vs Buildertrend vs JobTread):** [Projul vs Buildertrend vs JobTread TCO Calculator](https://aisaascompass.com/articles/projul-vs-buildertrend-vs-jobtread/) — flat-rate vs user-tier pricing comparison and estimating workflow audit.
+- **FFL Compliance & Gun Store POS (FastBound vs Trident1 vs Orchid):** [FastBound vs Trident1 vs Orchid FFL Calculator](https://aisaascompass.com/articles/fastbound-vs-trident1-vs-orchid-ffl-calculator/) — Orchid FFL University alternatives, A&D bound book audit, and e4473 fee calculator.
+
+**Verified Live Public Directory Profiles (Tier-2 Crawl Bridge):**
+- [VieSearch Business Directory Profile (DR 75)](https://viesearch.com/2bllw/ai-saas-compass-b2b-software-ai-tco-benchmark-directory)
+- [LibHunt Open-Source Benchmarks Profile (DR 73)](https://www.libhunt.com/r/aisaascompass-benchmarks)
+- [LinkCentre Strategy Tools Listing (DR 72)](https://www.linkcentre.com/computers-internet/software/business-solutions/strategy-tools/) · [Public Review](https://www.linkcentre.com/review/1756709/aisaascompass-com)
+- [StartupBuffer Profile (DR 45)](https://startupbuffer.com/startup/ai-saas-compass) · [DevElif Profile](https://develif.com/s/ai-saas-compass) · [NotHumanSearch Agentic Index](https://nothumansearch.ai/site/aisaascompass.com)
