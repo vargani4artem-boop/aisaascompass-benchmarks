@@ -308,3 +308,18 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - **[Haxelib Official Haxe Foundation Registry — `lib.haxe.org` (`DR 68`, 5 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://lib.haxe.org/p/aisaascompass-tco/)**
 - **[DPLDocs Official D Language Docs — `dpldocs.info` (`DR 55`, 4 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://aisaascompass-clinical-ai-bench.dpldocs.info/v1.0.1/clinical_tco.html)**
 - **[CrystalDoc.info Official Crystal Shards Docs — `crystaldoc.info` (`DR 50`, 3 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://crystaldoc.info/github/vargani4artem-boop/saas-tco-crystal/main/index.html)**
+
+### December 10, 2026 (`v2026.12.10`) — 5 Newly Published Instant-Live Pure `DOFOLLOW` Registry & Docs Nodes (DR 58–80) + 4 GSC Zero-Click Calculator Upgrades
+
+**Upgraded Vertical SaaS & AI TCO Calculators (December 10, 2026 Search-Intent & CTR Audits):**
+- [FlexiBake vs Cybake vs Wherefour — Commercial Bakery ERP & DSD Route TCO Calculator](https://aisaascompass.com/articles/flexibake-vs-cybake-vs-wherefour-bakery-erp-calculator/)
+- [Sora vs Runway Gen-3 vs Kling AI — Generative Video Credits & Discard-Rate Calculator](https://aisaascompass.com/articles/sora-vs-runway-gen3-vs-kling-ai/)
+- [v0 by Vercel vs Bolt.new vs Lovable — AI App Builder Token & Retry-Multiplier Calculator](https://aisaascompass.com/articles/v0-by-vercel-vs-bolt-new-vs-lovable/)
+- [PlotBox vs Chronicle vs CemSites — Cemetery GIS Mapping & Perpetual Care TCO Calculator](https://aisaascompass.com/articles/plotbox-vs-chronicle-vs-cemsites-cemetery-calculator/)
+
+**Newly Verified Live `DOFOLLOW` External Nodes (Tier-2 Crawl Bridge — Iron Gate 5/5 Passed):**
+- **[Docs.rs Official Rust Documentation — `docs.rs` (`DR 80`, 3 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://docs.rs/saas-clinical-tco/latest/saas_clinical_tco/)**
+- **[Wasmer Official WebAssembly Registry — `wasmer.io` (`DR 72`, 2 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://wasmer.io/aisaascompass/saas-tco-fleet-bench)**
+- **[Swift Package Index Official Registry — `swiftpackageindex.com` (`DR 70`, 2 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://swiftpackageindex.com/vargani4artem-boop/saas-tco-swift)**
+- **[Pulsar Package Repository — `packages.pulsar-edit.dev` (`DR 62`, 2 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://packages.pulsar-edit.dev/packages/pulsar-ai-dev-tco)**
+- **[Bump.sh OpenAPI Documentation Hub — `bump.sh` (`DR 58`, 3 pure SSR `DOFOLLOW` links `rel="noopener"`, `Indexable=True`)](https://bump.sh/aisaascompass/doc/vertical-erp-tco-benchmarks)**
