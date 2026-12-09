@@ -300,3 +300,11 @@ Official open-data repository for **[AI SaaS Compass](https://aisaascompass.com/
 - [LibHunt Open-Source Benchmarks Profile (DR 73)](https://www.libhunt.com/r/aisaascompass-benchmarks)
 - [LinkCentre Strategy Tools Listing (DR 72)](https://www.linkcentre.com/computers-internet/software/business-solutions/strategy-tools/) · [Public Review](https://www.linkcentre.com/review/1756709/aisaascompass-com)
 - [StartupBuffer Profile (DR 45)](https://startupbuffer.com/startup/ai-saas-compass) · [DevElif Profile](https://develif.com/s/ai-saas-compass) · [NotHumanSearch Agentic Index](https://nothumansearch.ai/site/aisaascompass.com)
+
+### December 9, 2026 (`v2026.12.09`) — 5 Newly Published Instant-Live Pure `DOFOLLOW` Open-Source Registry & Documentation Nodes (Iron Gate 5/5 Passed)
+
+- **[Go Packages Official Registry — `pkg.go.dev` (`DR 90`, 2 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://pkg.go.dev/github.com/vargani4artem-boop/saas-tco-bench)**
+- **[GoDocs.io SourceHut GoDoc Server — `godocs.io` (`DR 65`, 2 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://godocs.io/github.com/vargani4artem-boop/saas-tco-bench)**
+- **[Haxelib Official Haxe Foundation Registry — `lib.haxe.org` (`DR 68`, 5 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://lib.haxe.org/p/aisaascompass-tco/)**
+- **[DPLDocs Official D Language Docs — `dpldocs.info` (`DR 55`, 4 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://aisaascompass-clinical-ai-bench.dpldocs.info/v1.0.1/clinical_tco.html)**
+- **[CrystalDoc.info Official Crystal Shards Docs — `crystaldoc.info` (`DR 50`, 3 pure SSR `DOFOLLOW` links `rel=""`, `Indexable=True`)](https://crystaldoc.info/github/vargani4artem-boop/saas-tco-crystal/main/index.html)**
